@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width:100%
+}
+.container{
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+}
+.top-bar{
+    background-color: black;
+    color: white;
+}
+.container span{
+    margin: 0 10px;
+}
+.btn{
+    margin: 0 10px;
+}
+.main-header{
+    display:flex;
+    height: 60px;
+    background-color: blueviolet;
+}
+.main-header img{
+    height: 60px;
+    border-radius: 30px;
+    padding: 10px 10px;
+}
+.main-header span{
+    color:white;
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.main-header nav ul{
+    display: flex;
+    list-style: none;
+}
+.main-header nav ul li{
+    margin: 0 10px;
+    padding: 20px 5px;
+}
+.main-header nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+.current-tab{
+    background-color: blue;
+}
+.main-header nav ul li a:hover{
+    background-color: rgba(0, 255, 255, 0.75);
+}
+.heading{
+    display: flex;
+    width: 100%;
+    height: 50px;
+    color:yellow;
+    background-color: blue;
+    font-size: 40px;
+    padding: 0 43%;
+}
+main{
+    background-color: lightgray;
+}
+main div{
+    display: flex;
+    justify-content: center;
+}
+main img{
+    position: relative;
+    width:100%;
+    height:auto;
+}
+main span{
+    position: absolute;
+    color: gray;
+    font-size: 75px;
+}
+.main-content{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 10px;
+}
+.main-content h1{
+    text-align: center;
+}
+.main-content ul{
+    padding: 20px;
+}
+.footer-container{
+    padding: 25px;
+    color: white;
+    background: black;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.footer-container .footer-box{
+    font-size: 20px;
+    font-weight: 175px;
+    height:auto;
+}
+.footer-container .footer-box h3{
+    color: lightskyblue;
+    border-bottom:3px solid red;
+}
+#QL a{
+    text-decoration: none;
+    color:white
+}
+.foot-end{
+    background: gray;
+    color:white;
+    font-size: 25px;
+}
+@media (max-width:900px){
+    .main-header nav{
+        display: none;
+    }
+}
